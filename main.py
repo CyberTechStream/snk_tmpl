@@ -24,7 +24,7 @@ class Eat(Sprite):
 
     def update(self):
         self.timer += 1
-        if self.timer > 100:
+        if self.timer > 500:
             self.timer = 0
             self.random_position()
 
@@ -214,7 +214,7 @@ while running:
         screen.blit(end_text, (150, 200))
 
     pygame.display.flip()
-    clock.tick(40)
+    clock.tick(60)
 
 pygame.quit()
 
